@@ -1,0 +1,11 @@
+ultralytics>=8.4.0,<9.0
+torch>=2.1.0
+torchvision>=0.16.0
+onnx
+onnxruntime
+onnxsim
+pyyaml
+
+# flash-attn is required by YOLO12's attention mechanism.
+# Install separately as it needs CUDA toolkit at build time:
+#   pip install flash-attn --no-build-isolation
